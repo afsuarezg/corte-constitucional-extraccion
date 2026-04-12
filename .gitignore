@@ -1,3 +1,6 @@
+# .rtf files
+*.rtf
+
 # Python
 __pycache__/
 *.py[cod]
@@ -10,5 +13,3 @@ __pycache__/
 downloads/
 test_downloads/
 
-# Playwright browser binaries
-/ms-playwright/
